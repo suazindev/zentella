@@ -12,7 +12,7 @@ Navegador para Windows 10 y 11, pensado para jugar. Interfaz propia, bloqueo de 
 2. El programa no está firmado, así que Windows puede avisar de que no reconoce al editor. Para seguir, pulsa **Más información > Ejecutar de todas formas**.
 3. Pulsa **Instalar**. No pide permisos de administrador.
 
-Para actualizar, usa el instalador nuevo: conserva favoritos, pestañas y ajustes. Para quitarla, ve a las aplicaciones instaladas en los ajustes de Windows.
+Desde la 0.2.4, Zentella avisa cuando hay una versión nueva: pulsa **Actualizar** y vuelve con tus pestañas. También puedes abrir el instalador nuevo. En ambos casos conserva favoritos y ajustes. Para quitarla, ve a las aplicaciones instaladas en los ajustes de Windows.
 
 Para comprobar la descarga, compara su huella SHA-256 con la de [SHA256SUMS.txt](SHA256SUMS.txt):
 
@@ -41,7 +41,7 @@ En el Administrador de tareas de Windows, las páginas aparecen como «WebView2�
 - Ocho temas con fondos dibujados por el propio programa, o tu imagen.
 - Favoritos (con importación), historial, descargas, zoom por sitio, pantalla completa y recuperación de pestañas tras un cierre brusco.
 
-No envía datos propios, no muestra noticias ni anuncios, y no incluye IA. Por su cuenta solo se conecta a `easylist.to` para las listas del bloqueador. El motor es de Microsoft y tiene sus propias conexiones.
+No envía datos propios, no muestra noticias ni anuncios, y no incluye IA. Por su cuenta solo se conecta a `easylist.to`, para las listas del bloqueador, y a GitHub una vez al día, para saber si hay versión nueva. No envía ningún dato tuyo, y lo segundo se apaga en **Ajustes > Zentella**. El motor es de Microsoft y tiene sus propias conexiones.
 
 ## Atajos
 
@@ -60,7 +60,7 @@ No envía datos propios, no muestra noticias ni anuncios, y no incluye IA. Por s
 ## Límites
 
 - **Google** bloquea por norma sus botones «Iniciar sesión con Google» en navegadores incrustados. Puede funcionar o no, y no depende de Zentella.
-- No admite extensiones ni se actualiza sola (el motor sí).
+- No admite extensiones.
 - Los anuncios dentro de los vídeos de YouTube y Twitch no se quitan de forma fiable.
 - El vídeo flotante depende de que la web permita ampliar el vídeo.
 
