@@ -1,0 +1,2 @@
+5ffb822fb86d0eb0af9ba6d4ba34d72e68374eaa048c867e09f20a04461e92bb  Zentella-Instalador.exe
+7f0367464778976630374abd098c45ea1b9ba6e208d9e37473ef800a91b02e24  Zentella-Instalador.zip
