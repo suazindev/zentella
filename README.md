@@ -6,7 +6,7 @@ Navegador para Windows 10 y 11, pensado para jugar. Interfaz propia, bloqueo de 
 
 ## Descargar
 
-**[Descargar el instalador de Zentella 0.2.3](https://github.com/suazindev/zentella/raw/main/Zentella-Instalador.exe)** (3,4 MB). También está [dentro de un zip](https://github.com/suazindev/zentella/raw/main/Zentella-Instalador.zip).
+**[Descargar el instalador de Zentella 0.2.4](https://github.com/suazindev/zentella/raw/main/Zentella-Instalador.exe)** (3,4 MB). También está [dentro de un zip](https://github.com/suazindev/zentella/raw/main/Zentella-Instalador.zip).
 
 1. Abre `Zentella-Instalador.exe`.
 2. El programa no está firmado, así que Windows puede avisar de que no reconoce al editor. Para seguir, pulsa **Más información > Ejecutar de todas formas**.
